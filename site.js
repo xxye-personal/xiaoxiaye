@@ -98,6 +98,7 @@ function renderEntry(p){
   const title=esc(p.title)
   const discussion=p.type==='discussions', erratum=p.type==='erratum'
   const label=discussion?[p.month,p.year].filter(Boolean).join(' '):erratum?'Erratum':labelFor(p)
+  const category=p.category?'<span class="category">'+esc(p.category)+'</span>':''
   const authorPrefix=discussion?'Paper by ':erratum?'Original article by ':''
   const volume=(p.volume||'')+(p.issue?'('+p.issue+')':'')+(p.articleYear?' ('+p.articleYear+')':'')
   const details=discussion?p.location:[volume,p.pages,p.note].filter(Boolean).join(', ')
@@ -107,7 +108,7 @@ function renderEntry(p){
   const context=p.context?'<p class="context">'+esc(p.context)+'</p>':''
   const links=[]
   if(p.summary) links.push('<button data-summary aria-expanded="false" aria-controls="summary-'+esc(p.id)+'">Summary</button>')
-  if(p.doi) links.push(link('https://doi.org/'+p.doi, p.type==='other'?'Chapter':'DOI'))
+  if(p.doi) links.push(link('https://doi.org/'+p.doi, p.category==='Book chapter'?'Chapter':'DOI'))
   if(p.pdf) links.push(link(drive(p.pdf),discussion?'Discussion (PDF)':'PDF'))
   if(p.ssrn) links.push(link('https://ssrn.com/abstract='+p.ssrn,'SSRN'))
   if(p.code) links.push(link(drive(p.code),'Replication code'))
@@ -115,7 +116,7 @@ function renderEntry(p){
   if(!p.type)links.push('<button data-cite aria-haspopup="dialog">BibTeX</button>')
   const summary=p.summary?'<p class="summary" id="summary-'+esc(p.id)+'" hidden>'+esc(p.summary)+'</p>':''
   return '<article class="entry" id="'+esc(p.id)+'" aria-labelledby="title-'+esc(p.id)+'">'+
-    '<div class="label">'+esc(label)+'</div><div><h3 id="title-'+esc(p.id)+'">'+title+'</h3>'+
+    '<div class="label">'+esc(label)+category+'</div><div><h3 id="title-'+esc(p.id)+'">'+title+'</h3>'+
     '<p class="by">'+authorPrefix+esc(names(p.authors.split(', ')))+'</p>'+venue+context+
     (links.length?'<div class="actions">'+links.join('')+'</div>':'')+summary+'</div></article>'
 }
@@ -143,7 +144,7 @@ if($('#entries')){
     const data=sorted.filter(p=>query?
       normal(query).split(' ').every(q=>normal([
         p.title,p.authors,p.year,p.status,p.summary,p.journal,p.doi,p.ssrn,types[groupOf(p)],
-        p.month,p.conference,p.location,p.articleYear,p.context,p.type
+        p.month,p.conference,p.location,p.articleYear,p.context,p.type,p.note,p.category,p.category && p.category+'s'
       ].join(' ')).includes(q))
       :groupOf(p)===group)
     for(const b of all('[data-type]')) b.setAttribute('aria-pressed',String(!query&&b.dataset.type===group))

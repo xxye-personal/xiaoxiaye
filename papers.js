@@ -216,15 +216,17 @@ const papers = [
     links: {"Slides": "https://drive.google.com/file/d/1XAaxH2-gcYQ-JS_aMiMw5K9YfIlhR29f/view", "Video": "https://youtu.be/lD7Yb6541jk"},
     summary: "The gap between credit default swap and bond spreads varies across firms. We show how different exposures to economic uncertainty in the two markets help explain this variation."
   },
-  // Invited articles and book chapters
+  // Other publications. The optional category appears with the year or publication status.
   {
     id: "capital-market", type: "other", status: "Forthcoming",
+    category: "Invited publication",
     title: "The Capital Market Implications of Climate Risk Disclosure",
     authors: "Jiang Luo, Konstantinos Stathopoulos, Avanidhar Subrahmanyam, Xiaoxia Ye, Ran Zhao",
     journal: "Review of Behavioral Finance", ssrn: "4891166"
   },
   {
     id: "capco", type: "other", year: 2026,
+    category: "Invited publication",
     title: "The Trade Imbalance Network and Currency Fluctuations",
     authors: "Ai Jun Hou, Lucio Sarno, Xiaoxia Ye",
     journal: "The Capco Journal of Financial Transformation", volume: "62", pages: "60–69",
@@ -232,9 +234,10 @@ const papers = [
   },
   {
     id: "short-rate", type: "other", year: 2018,
+    category: "Book chapter",
     title: "Term Structure, Market Expectations of the Short Rate, and Expected Inflation",
     authors: "Xiaoxia Ye, Jian Luo",
-    journal: "New Methods in Fixed Income Modeling", note: "Book chapter · Springer, Cham",
+    journal: "New Methods in Fixed Income Modeling", note: "Springer, Cham",
     doi: "10.1007/978-3-319-95285-7_1"
   },
   // Conference discussions. Authors are those of the paper discussed.

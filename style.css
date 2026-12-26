@@ -135,8 +135,9 @@ details[open] summary::after{content:"−"}
 .search input{min-width:0;flex:1;color:var(--ink);outline:none}
 .search input::placeholder{color:var(--muted)}
 .status{color:var(--muted);font-size:.94rem;padding:1.5rem 0 1rem}
-.entry{display:grid;grid-template-columns:13% 1fr;gap:1.6rem;border-top:1px solid var(--line);padding:2.1rem 0}
+.entry{display:grid;grid-template-columns:max(8rem,13%) 1fr;gap:1.6rem;border-top:1px solid var(--line);padding:2.1rem 0}
 .entry .label{font-family:var(--serif);color:var(--teal);font-size:1.14rem;letter-spacing:-.025em}
+.entry .category{display:block;margin-top:.32rem;color:var(--muted);font:400 .875rem/1.4 "DM Sans",sans-serif;letter-spacing:normal}
 .entry h3{font-size:clamp(1.32rem,1.9vw,1.55rem);text-wrap:pretty}
 .entry .by{margin:.6rem 0 .3rem}
 .entry .context{max-width:50rem;margin-top:.8rem}
@@ -201,6 +202,7 @@ dialog .actions{font-weight:700}
   .footlinks{grid-column:1/-1;display:flex;gap:.7rem 1.5rem;justify-self:start;flex-wrap:wrap}
   .entry{grid-template-columns:1fr;gap:.4rem}
   .entry .label{font:700 1rem/1.45 "DM Sans",sans-serif}
+  .entry .category{display:inline-block;margin:0 0 0 .65rem;padding-left:.65rem;border-left:1px solid #b6c8ce}
 }
 @media(max-width:720px){
   .wrap{width:88%}
