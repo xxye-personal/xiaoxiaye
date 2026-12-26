@@ -35,7 +35,7 @@ $('header').addEventListener('focusout', e => {if(e.relatedTarget && !$('header'
 if($('#features')){
   $('#features').innerHTML = papers.filter(p=>p.art).slice(0,3).map(p =>
     '<a class="feature" href="research.html#'+esc(p.id)+'">'+
-      '<div class="art"><img width="720" height="334" alt="" src="'+esc(p.art)+'.svg"></div>'+
+      '<div class="art"><img alt="'+esc(p.artAlt || '')+'" src="'+esc(p.art)+'"></div>'+
       '<div class="source">'+esc(p.journal.replace(" and Quantitative"," & Quantitative"))+" · "+esc(labelFor(p))+'</div>'+
       '<h3>'+esc(p.title)+'</h3><p class="by">'+esc(withAuthors(p))+'</p></a>'
   ).join('')

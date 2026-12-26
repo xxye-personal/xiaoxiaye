@@ -2,9 +2,13 @@
 // Keep the authors in publication order, separated by commas. Only the DOI identifier
 // and the Google Drive file ID are needed. Use links for other resources.
 // The first three articles with an 'art' field are featured on the homepage.
+// To update a figure, replace its file in images/publications using the same name.
+// If the figure's content changes, update 'artAlt' to describe it for screen readers.
 const papers = [
   {
-    id: "regime-switching", art: "regimes", year: 2026, status: "Forthcoming",
+    id: "regime-switching", year: 2026, status: "Forthcoming",
+    art: "images/publications/regime-switching.png",
+    artAlt: "Estimated probability of a bear market over time, with shaded periods and years marked from 1975 to 2020.",
     title: "Comparing Factor Models under Regime Switching",
     authors: "Shamim Ahmed, Cesare Robotti, Daniel Tsvetanov, Xiaoxia Ye",
     journal: "Management Science",
@@ -13,7 +17,9 @@ const papers = [
     summary: "Does the best factor model in a bull market also perform best in a downturn? We show that rankings based on the full sample largely reflect bull markets. Evaluating models separately across regimes reveals how much their performance converges during downturns."
   },
   {
-    id: "trade-imbalance", art: "trade", year: 2025,
+    id: "trade-imbalance", year: 2025,
+    art: "images/publications/trade-imbalance.png",
+    artAlt: "Illustration of international trade connections across the globe.",
     title: "The Trade Imbalance Network and Currency Returns",
     authors: "Ai Jun Hou, Lucio Sarno, Xiaoxia Ye",
     journal: "Journal of Financial Economics", volume: "172", pages: "104112",
@@ -22,7 +28,9 @@ const papers = [
     summary: "A country’s trade balance hides the structure of its bilateral surpluses and deficits. We show how a country’s position in the global network of trade imbalances helps predict currency returns through the risks that financial intermediaries bear."
   },
   {
-    id: "debt-maturity", art: "debt", year: 2026,
+    id: "debt-maturity", year: 2026,
+    art: "images/publications/debt-maturity.png",
+    artAlt: "Illustration of a group of office towers.",
     title: "Corporate Diversification and Debt Maturity",
     authors: "Enrico Onali, Xiaoxia Ye",
     journal: "Journal of Financial and Quantitative Analysis", volume: "61", issue: "3", pages: "1387–1428",
