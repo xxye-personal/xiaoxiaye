@@ -115,6 +115,7 @@ const papers = [
   {
     id: "forbearance", year: 2020,
     art: "images/publications/Lai_Ye_2020_FFC_TAF+TALF.png",
+    artAlt: "The forbearance measure began rising three years before the 2008 financial crisis",
     title: "How Does the Market View Bank Regulatory Capital Forbearance Policies?",
     authors: "Van Son Lai, Xiaoxia Ye",
     journal: "Journal of Money, Credit and Banking", volume: "52", issue: "8", pages: "1873–1907",
@@ -141,6 +142,7 @@ const papers = [
   {
     id: "municipal", year: 2019,
     art: "images/publications/Chun_et_al_2019_uninsured_insured.png",
+    artAlt: "The model shows insured municipal bond trades at a higher yield than their uninsured counterparts",
     title: "Modeling Municipal Yields with (and Without) Bond Insurance",
     authors: "Albert Lee Chun, Ethan Namvar, Xiaoxia Ye, Fan Yu",
     journal: "Management Science", volume: "65", issue: "8", pages: "3694–3713",
