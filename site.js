@@ -33,7 +33,7 @@ document.addEventListener('keydown', e => {
 $('header').addEventListener('focusout', e => {if(e.relatedTarget && !$('header').contains(e.relatedTarget))toggleMenu(false)})
 
 if($('#features')){
-  $('#features').innerHTML = papers.filter(p=>p.art).slice(0,3).map(p => {
+  $('#features').innerHTML = papers.filter(p=>p.art).map(p => {
     const figure = esc(p.art) + '?v=3'
     return '<article class="feature">'+
       '<a class="art" href="'+figure+'" target="_blank" rel="noopener" title="Open full-size figure in a new tab">'+
