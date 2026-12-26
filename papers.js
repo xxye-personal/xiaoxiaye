@@ -362,19 +362,7 @@ const papers = [
   },
   // Contributions to errata. The dates refer to the original articles.
   {
-    id: "erratum-circuit-breakers", type: "erratum",
-    title: "Circuit Breakers and Market Volatility: A Theoretical Perspective",
-    authors: "Avanidhar Subrahmanyam",
-    journal: "Journal of Finance", volume: "49", articleYear: 1994, pages: "237–254",
-    context: "I pointed out an error in the expression on page 244. The erratum lists my affiliation incorrectly. At the time, I was at Stockholm Business School, Stockholm University.",
-    links: {
-      "Journal erratum": "https://afajof.org/wp-content/uploads/files/clarifications/cbcorr.pdf",
-      "Erratum (backup PDF)": "https://www.dropbox.com/s/aw2xgky9vto2b3r/cbcorr.pdf?dl=0",
-      "My note to Prof. Subrahmanyam": "https://www.dropbox.com/s/xrhpysdzww25ct1/short_note.pdf?dl=0"
-    }
-  },
-  {
-    id: "erratum-new-ventures", type: "erratum",
+    id: "erratum-new-ventures", type: "erratum", year: 2020,
     title: "The Valuation and Return Dynamics of New Ventures",
     authors: "Jonathan B. Berk, Richard C. Green, Vasant Naik",
     journal: "Review of Financial Studies", volume: "17", articleYear: 2004, pages: "1–35",
@@ -383,6 +371,18 @@ const papers = [
       "Prof. Berk’s response": "https://drive.google.com/file/d/10L4c215oG_hjKfYQqlIEUoFSp3YqnozZ/view?usp=sharing",
       "My note to Prof. Berk": "https://drive.google.com/file/d/10MPDvqDGzhvQ_fsSJEwnSgtd53q0UOP-/view?usp=sharing",
       "Related 2025 article": "research.html#illiquidity"
+    }
+  },
+  {
+    id: "erratum-circuit-breakers", type: "erratum", year: 2016, 
+    title: "Circuit Breakers and Market Volatility: A Theoretical Perspective",
+    authors: "Avanidhar Subrahmanyam",
+    journal: "Journal of Finance", volume: "49", articleYear: 1994, pages: "237–254",
+    context: "I pointed out an error in the expression on page 244. The erratum lists my affiliation incorrectly. At the time, I was at Stockholm Business School, Stockholm University.",
+    links: {
+      "Journal erratum": "https://afajof.org/wp-content/uploads/files/clarifications/cbcorr.pdf",
+      "Erratum (backup PDF)": "https://www.dropbox.com/s/aw2xgky9vto2b3r/cbcorr.pdf?dl=0",
+      "My note to Prof. Subrahmanyam": "https://www.dropbox.com/s/xrhpysdzww25ct1/short_note.pdf?dl=0"
     }
   }
 ]
