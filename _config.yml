@@ -1,0 +1,5 @@
+# Keep the original Markdown homepage in the repository as a backup.
+# Only index.html should be published as the homepage.
+exclude:
+  - index.md
+  - README.md
