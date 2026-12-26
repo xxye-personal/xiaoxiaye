@@ -19,7 +19,7 @@ const papers = [
   {
     id: "trade-imbalance", year: 2025,
     art: "images/publications/trade-imbalance.png",
-    artAlt: "Illustration of international trade connections across the globe.",
+    artAlt: "US–China trade war counterfactual. The two panels compare trade networks, currency ranks and modelled returns before and after the change.",
     title: "The Trade Imbalance Network and Currency Returns",
     authors: "Ai Jun Hou, Lucio Sarno, Xiaoxia Ye",
     journal: "Journal of Financial Economics", volume: "172", pages: "104112",
@@ -30,7 +30,7 @@ const papers = [
   {
     id: "debt-maturity", year: 2026,
     art: "images/publications/debt-maturity.png",
-    artAlt: "Illustration of a group of office towers.",
+    artAlt: "Investment probabilities with short- and long-term debt for stand-alone and multi-division firms at different investment and borrowing costs.",
     title: "Corporate Diversification and Debt Maturity",
     authors: "Enrico Onali, Xiaoxia Ye",
     journal: "Journal of Financial and Quantitative Analysis", volume: "61", issue: "3", pages: "1387–1428",

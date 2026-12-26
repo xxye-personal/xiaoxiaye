@@ -33,12 +33,18 @@ document.addEventListener('keydown', e => {
 $('header').addEventListener('focusout', e => {if(e.relatedTarget && !$('header').contains(e.relatedTarget))toggleMenu(false)})
 
 if($('#features')){
-  $('#features').innerHTML = papers.filter(p=>p.art).slice(0,3).map(p =>
-    '<a class="feature" href="research.html#'+esc(p.id)+'">'+
-      '<div class="art"><img alt="'+esc(p.artAlt || '')+'" src="'+esc(p.art)+'"></div>'+
+  $('#features').innerHTML = papers.filter(p=>p.art).slice(0,3).map(p => {
+    const figure = esc(p.art) + '?v=3'
+    return '<article class="feature">'+
+      '<a class="art" href="'+figure+'" target="_blank" rel="noopener" title="Open full-size figure in a new tab">'+
+        '<img alt="'+esc(p.artAlt || p.title)+'" src="'+figure+'">'+
+        '<span class="sr">Open full-size figure in a new tab</span>'+
+        '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg>'+
+      '</a>'+
       '<div class="source">'+esc(p.journal.replace(" and Quantitative"," & Quantitative"))+" · "+esc(labelFor(p))+'</div>'+
-      '<h3>'+esc(p.title)+'</h3><p class="by">'+esc(withAuthors(p))+'</p></a>'
-  ).join('')
+      '<h3><a href="research.html#'+esc(p.id)+'">'+esc(p.title)+'</a></h3>'+
+      '<p class="by">'+esc(withAuthors(p))+'</p></article>'
+  }).join('')
 }
 if($('#archives')){
   $('#archives').innerHTML = papers.filter(p=>p.code).map(p =>
