@@ -360,7 +360,8 @@ const papers = [
     authors: "R. Moro, S. Aliakbari, G. Prato, D. Nepelski",
     conference: "5th Annual Risk Management Conference", location: "Singapore"
   },
-  // Contributions to errata. The dates refer to the original articles.
+  // Contributions to errata. Use year for the contribution date in the first column.
+  // Use articleYear for the original publication date in the journal citation.
   {
     id: "erratum-new-ventures", type: "erratum", year: 2020,
     title: "The Valuation and Return Dynamics of New Ventures",

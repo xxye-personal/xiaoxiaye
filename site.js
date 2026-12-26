@@ -97,7 +97,9 @@ function cite(p){
 function renderEntry(p){
   const title=esc(p.title)
   const discussion=p.type==='discussions', erratum=p.type==='erratum'
-  const label=discussion?[p.month,p.year].filter(Boolean).join(' '):erratum?'Erratum':labelFor(p)
+  const label = discussion ? [p.month,p.year].filter(Boolean).join(' ')
+    : erratum ? (p.year || 'Erratum')
+    : labelFor(p)
   const category=p.category?'<span class="category">'+esc(p.category)+'</span>':''
   const authorPrefix=discussion?'Paper by ':erratum?'Original article by ':''
   const volume=(p.volume||'')+(p.issue?'('+p.issue+')':'')+(p.articleYear?' ('+p.articleYear+')':'')
