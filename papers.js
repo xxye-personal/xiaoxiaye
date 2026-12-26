@@ -148,7 +148,7 @@ const papers = [
   },
   {
     id: "cds-spreads", year: 2019,
-    art: "images/publications/regime-switching.png",
+    art: "images/publications/Jarrow_Li_Ye_Hu_2018_mispricing_profits.png",
     artAlt: "Returns histogram and cumulative return time series",
     title: "Exploring Mispricing in the Term Structure of CDS Spreads",
     authors: "Robert Jarrow, Haitao Li, Xiaoxia Ye, May Hu",
