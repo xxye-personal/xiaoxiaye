@@ -240,6 +240,13 @@ const papers = [
   // Conference discussions. Authors are those of the paper discussed.
   // Within a year, list the latest event first. The discussion PDF is optional.
   {
+    id: "discussion-belief-distortions", type: "discussions", year: 2026, month: "June",
+    title: "Belief Distortions, Asset Prices, and Unemployment Fluctuations",
+    authors: "Do Q. Lee",
+    conference: "Durham JMP Conference", location: "Durham, UK",
+    pdf: "1dfbe9495SP0KVn62BoDPixCgxwP1Brix"
+  },
+  {
     id: "discussion-corporate-profits", type: "discussions", year: 2024, month: "June",
     title: "The Changing Structure of Corporate Profits",
     authors: "Murray Z. Frank, Jing Gao",
