@@ -236,5 +236,143 @@ const papers = [
     authors: "Xiaoxia Ye, Jian Luo",
     journal: "New Methods in Fixed Income Modeling", note: "Book chapter · Springer, Cham",
     doi: "10.1007/978-3-319-95285-7_1"
+  },
+  // Conference discussions. Authors are those of the paper discussed.
+  // Within a year, list the latest event first. The discussion PDF is optional.
+  {
+    id: "discussion-corporate-profits", type: "discussions", year: 2024, month: "June",
+    title: "The Changing Structure of Corporate Profits",
+    authors: "Murray Z. Frank, Jing Gao",
+    conference: "Lake District Workshop in Corporate Finance", location: "Lancaster, UK",
+    pdf: "11j7xJJ_ZZVCOMvHGt83660ZJD5k7UcVA"
+  },
+  {
+    id: "discussion-wage-negotiations", type: "discussions", year: 2021, month: "May",
+    title: "Do Firms Leave Workers in the Dark Before Wage Negotiations?",
+    authors: "Sunny (Seung Yeon) Yoo",
+    conference: "37th International Conference of the French Finance Association (AFFI)", location: "Online",
+    pdf: "1B_CVhsCmgicQ0400hqoxZxzyCYi8LObc"
+  },
+  {
+    id: "discussion-consumer-credit", type: "discussions", year: 2021, month: "April",
+    title: "The Market Risk Premium for Unsecured Consumer Credit Risk",
+    authors: "Matthias Fleckenstein, Francis A. Longstaff",
+    conference: "Eastern Finance Association Annual Meeting", location: "Online",
+    pdf: "1ychSqnP4J4Xdzm5-NczzL-sazN7G0ary"
+  },
+  {
+    id: "discussion-public-information", type: "discussions", year: 2020, month: "December",
+    title: "The Social Value of Public Information When Not Everyone Is Privately Informed",
+    authors: "Stephanie Chan",
+    conference: "3rd GCFC", location: "Xiamen, China (online)",
+    pdf: "1mL-IxMP2gArrKU7U-VT5hr6IeVvNp6gD"
+  },
+  {
+    id: "discussion-model-complexity", type: "discussions", year: 2019, month: "June",
+    title: "Does Model Complexity Add Value to Asset Allocation? Evidence from Machine Learning Forecasting Models",
+    authors: "Iason Kynigakis, Ekaterini Panopoulou",
+    conference: "12th IAFDS", location: "Milan, Italy",
+    pdf: "1mzvBmeBJdS1JqOqnqIxBON8IXaaGcg2s"
+  },
+  {
+    id: "discussion-counterparty-default", type: "discussions", year: 2015, month: "October",
+    title: "The Relation between Counter-party Default and Interest Rate Volatility, and Its Impact on the Credit Risk of Interest Rate Derivatives",
+    authors: "Geoffrey R. Harris, Tao L. Wu, Jiarui Yang",
+    conference: "FMA Annual Meeting", location: "Orlando, USA",
+    pdf: "1LRDVQZBom5U2LD3_dA-7J-uMfx_Oobt5"
+  },
+  {
+    id: "discussion-implicit-guarantees", type: "discussions", year: 2015, month: "October",
+    title: "Pricing of Implicit Guarantees for Financial Institutions",
+    authors: "Jakob J. Bosma",
+    conference: "FMA Annual Meeting", location: "Orlando, USA",
+    pdf: "1V7n7sZEvfQuJR8qJEbm8Gg_jR2jxnN13"
+  },
+  {
+    id: "discussion-systematic-risk", type: "discussions", year: 2015, month: "August",
+    title: "Systematic Risk and Yield Premiums in the Bond Market",
+    authors: "Liang Fu, Austin Murphy, Terry Benzschawel",
+    conference: "4th Conference on Credit Analysis and Risk Management", location: "Basel, Switzerland",
+    pdf: "1GAT8bMGCD1sZ-mOLM7j9s5OKXljmkh7w"
+  },
+  {
+    id: "discussion-treasury-market", type: "discussions", year: 2015, month: "July",
+    title: "Risk and Return Trade-off in the U.S. Treasury Market",
+    authors: "Eric Ghysels, Anh Le, Sunjin Park, Haoxiang Zhu",
+    conference: "China International Conference in Finance", location: "Chengdu, China",
+    pdf: "1IQ9xmVYy7cn2EuLNeS58KRgIwxNI6GyW"
+  },
+  {
+    id: "discussion-variance-premia", type: "discussions", year: 2015, month: "July",
+    title: "Inferring Volatility Dynamics and Variance Risk Premia: An Efficient Bayesian Approach",
+    authors: "Andras Fulop, Junye Li",
+    conference: "China International Conference in Finance", location: "Chengdu, China",
+    pdf: "13bXdrI2yWnaElwTOeWKvH8PmXCef69Cx"
+  },
+  {
+    id: "discussion-forecasting-bond-returns", type: "discussions", year: 2014, month: "November",
+    title: "Forecasting Corporate Bond Returns: A Regressed Combination Approach",
+    authors: "Hai Lin, Chunchi Wu, Guofu Zhou",
+    conference: "Finance Workshop, School of Economics and Finance, Victoria University of Wellington", location: "Wellington, New Zealand",
+    pdf: "1ghbxFmDr1G8DAuFQ5dMZi4APJwSkS-C7"
+  },
+  {
+    id: "discussion-bond-valuations", type: "discussions", year: 2014, month: "July",
+    title: "Sentiment and Corporate Bond Valuations Before and After the Onset of the Credit Crisis",
+    authors: "Jing-Zhi Huang, Marco Rossi, Yuan Wang",
+    conference: "China International Conference in Finance", location: "Chengdu, China",
+    pdf: "1Rh8Bg7znpxNl0k6YXpV3Rn3dopR9-K7D"
+  },
+  {
+    id: "discussion-indian-options", type: "discussions", year: 2014, month: "April",
+    title: "Pricing Performance of Ad-Hoc Black-Scholes Models vis-à-vis TSRV Based Black-Scholes Model: Empirical Evidences from Indian Options Market",
+    authors: "Alok Dixit, Shivam Singh",
+    conference: "Financial Markets & Corporate Governance Conference", location: "Brisbane, Australia",
+    pdf: "1GxreV6xD6a__uenwGv5dBhSG7jgmkUE_"
+  },
+  {
+    id: "discussion-senior-credit-spreads", type: "discussions", year: 2013, month: "September",
+    title: "The Impact of Liquidity on Senior Credit Spreads during the Subprime Crisis",
+    authors: "Miriam Marra",
+    conference: "AIDEA Bicentenary Conference, Banking and Finance Track", location: "Lecce, Italy",
+    pdf: "1uynwb-16BIvt-2HcPoywGktGOUgH27d0"
+  },
+  {
+    id: "discussion-lgfv-bonds", type: "discussions", year: 2011, month: "October",
+    title: "The Determinants of the Credit Rating of Local Government Financing Vehicle Bonds in China",
+    authors: "Robin H. Luo, Linfeng Chen",
+    conference: "Workshop in Fixed Income and Bond Markets", location: "Xiamen University, China",
+    pdf: "1Zg3kmw5qK-VMGXKUCmzOW9QDXUp7oMm4"
+  },
+  {
+    id: "discussion-distress-innovation", type: "discussions", year: 2011, month: "July",
+    title: "Corporate Distress and Innovation in Asia",
+    authors: "R. Moro, S. Aliakbari, G. Prato, D. Nepelski",
+    conference: "5th Annual Risk Management Conference", location: "Singapore"
+  },
+  // Contributions to errata. The dates refer to the original articles.
+  {
+    id: "erratum-circuit-breakers", type: "erratum",
+    title: "Circuit Breakers and Market Volatility: A Theoretical Perspective",
+    authors: "Avanidhar Subrahmanyam",
+    journal: "Journal of Finance", volume: "49", articleYear: 1994, pages: "237–254",
+    context: "I pointed out an error in the expression on page 244. The erratum lists my affiliation incorrectly. At the time, I was at Stockholm Business School, Stockholm University.",
+    links: {
+      "Journal erratum": "https://afajof.org/wp-content/uploads/files/clarifications/cbcorr.pdf",
+      "Erratum (backup PDF)": "https://www.dropbox.com/s/aw2xgky9vto2b3r/cbcorr.pdf?dl=0",
+      "My note to Prof. Subrahmanyam": "https://www.dropbox.com/s/xrhpysdzww25ct1/short_note.pdf?dl=0"
+    }
+  },
+  {
+    id: "erratum-new-ventures", type: "erratum",
+    title: "The Valuation and Return Dynamics of New Ventures",
+    authors: "Jonathan B. Berk, Richard C. Green, Vasant Naik",
+    journal: "Review of Financial Studies", volume: "17", articleYear: 2004, pages: "1–35",
+    context: "Shamim Ahmed, Ziwen Bu and I used the corrected model in “Illiquidity, R&D Investment, and Stock Returns” (Journal of Money, Credit and Banking, 2025, 57(4), 981–1022).",
+    links: {
+      "Prof. Berk’s response": "https://drive.google.com/file/d/10L4c215oG_hjKfYQqlIEUoFSp3YqnozZ/view?usp=sharing",
+      "My note to Prof. Berk": "https://drive.google.com/file/d/10MPDvqDGzhvQ_fsSJEwnSgtd53q0UOP-/view?usp=sharing",
+      "Related 2025 article": "research.html#illiquidity"
+    }
   }
 ]

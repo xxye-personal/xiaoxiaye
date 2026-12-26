@@ -126,10 +126,11 @@ details[open] summary::after{content:"−"}
 .students h3:not(:first-child){margin-top:.7rem}
 .catalogue{padding-block:2.5rem 4rem}
 .toolbar,.status,.dialog-head{justify-content:space-between;gap:1rem}
-.filters{gap:2rem;flex-wrap:wrap}
-.filters button{padding:.55rem 0;border-bottom:2px solid transparent;color:var(--muted);font-size:1.1rem}
-.filters button[aria-pressed=true]{color:var(--teal);font-weight:700;border-bottom-color:currentColor}
-.search{gap:.6rem;padding:.65rem .9rem;border:1px solid #9ab0bb;border-radius:5px}
+.toolbar{flex-wrap:wrap}
+.filters{gap:.55rem 1.25rem;flex-wrap:wrap}
+.filters button{padding:.55rem 0;border-bottom:2px solid transparent;color:var(--muted);font-size:1rem}
+.filters button[aria-pressed=true]{color:var(--teal);font-weight:700;border-bottom-color:currentColor;text-decoration:none}
+.search{width:14.5rem;gap:.6rem;padding:.65rem .9rem;border:1px solid #9ab0bb;border-radius:5px}
 .search:focus-within{outline:2px solid var(--teal)}
 .search input{min-width:0;flex:1;color:var(--ink);outline:none}
 .search input::placeholder{color:var(--muted)}
@@ -138,6 +139,7 @@ details[open] summary::after{content:"−"}
 .entry .label{font-family:var(--serif);color:var(--teal);font-size:1.14rem;letter-spacing:-.025em}
 .entry h3{font-size:clamp(1.32rem,1.9vw,1.55rem);text-wrap:pretty}
 .entry .by{margin:.6rem 0 .3rem}
+.entry .context{max-width:50rem;margin-top:.8rem}
 .venue{color:var(--ink)}
 .venue strong{font-style:italic;font-weight:400}
 .entry .actions{font-size:.975rem;font-weight:700;margin-top:.86rem}
@@ -155,7 +157,9 @@ dialog .actions{font-weight:700}
   .profiles a{font-size:.93rem;gap:.4rem}
   .portrait img{aspect-ratio:1}
   .features{gap:1.45rem}
-  .filters{gap:1.25rem}
+}
+@media(max-width:1279px){
+  .search{width:100%;order:-1}
 }
 @media(max-width:1060px){
   .wrap{width:91%}
@@ -171,10 +175,9 @@ dialog .actions{font-weight:700}
   .profiles a{font-size:.9rem}
   .profiles .icon{width:1.1rem}
   .footgrid{grid-template-columns:39% 44% 17%}
-  .toolbar{flex-wrap:wrap}
-  .filters button{font-size:1rem}
 }
 @media(max-width:925px){
+  .filters{max-width:35rem}
   .bar{min-height:4.6rem;flex-wrap:wrap;gap:1rem}
   nav{order:4;width:100%;flex-wrap:wrap;padding-bottom:1rem}
   .enhanced nav{display:none}
@@ -198,7 +201,6 @@ dialog .actions{font-weight:700}
   .footlinks{grid-column:1/-1;display:flex;gap:.7rem 1.5rem;justify-self:start;flex-wrap:wrap}
   .entry{grid-template-columns:1fr;gap:.4rem}
   .entry .label{font:700 1rem/1.45 "DM Sans",sans-serif}
-  .search{width:100%;order:-1}
 }
 @media(max-width:720px){
   .wrap{width:88%}
@@ -238,6 +240,11 @@ dialog .actions{font-weight:700}
   .entry .actions{column-gap:1.1rem}
   .status{padding-top:1rem}
   dialog{padding:1.1rem}
+}
+@media(max-width:480px){
+  .filters{display:grid;grid-template-columns:auto 1fr;gap:.4rem .8rem}
+  .filters button{text-align:left;justify-self:start;line-height:1.4;min-height:2.5rem}
+  .filters button:last-child{grid-column:1/-1}
 }
 @media(max-width:510px){
   .bar .cv span{font-size:0}

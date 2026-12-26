@@ -96,21 +96,28 @@ function cite(p){
 }
 function renderEntry(p){
   const title=esc(p.title)
-  const details=[(p.volume||'')+(p.issue?'('+p.issue+')':''),p.pages,p.note].filter(Boolean).join(', ')
-  const venue=p.journal?'<p class="venue"><strong>'+esc(p.journal)+'</strong>'+ (details?', '+esc(details):'')+'</p>':''
+  const discussion=p.type==='discussions', erratum=p.type==='erratum'
+  const label=discussion?[p.month,p.year].filter(Boolean).join(' '):erratum?'Erratum':labelFor(p)
+  const authorPrefix=discussion?'Paper by ':erratum?'Original article by ':''
+  const volume=(p.volume||'')+(p.issue?'('+p.issue+')':'')+(p.articleYear?' ('+p.articleYear+')':'')
+  const details=discussion?p.location:[volume,p.pages,p.note].filter(Boolean).join(', ')
+  const source=discussion?p.conference:p.journal
+  const venue=source?'<p class="venue"><strong>'+esc(source)+'</strong>'+
+    (details?(discussion?' · ':', ')+esc(details):'')+'</p>':''
+  const context=p.context?'<p class="context">'+esc(p.context)+'</p>':''
   const links=[]
   if(p.summary) links.push('<button data-summary aria-expanded="false" aria-controls="summary-'+esc(p.id)+'">Summary</button>')
   if(p.doi) links.push(link('https://doi.org/'+p.doi, p.type==='other'?'Chapter':'DOI'))
-  if(p.pdf) links.push(link(drive(p.pdf),'PDF'))
+  if(p.pdf) links.push(link(drive(p.pdf),discussion?'Discussion (PDF)':'PDF'))
   if(p.ssrn) links.push(link('https://ssrn.com/abstract='+p.ssrn,'SSRN'))
   if(p.code) links.push(link(drive(p.code),'Replication code'))
   for(const [name,url] of Object.entries(p.links||{})) links.push(link(url,name))
   if(!p.type)links.push('<button data-cite aria-haspopup="dialog">BibTeX</button>')
   const summary=p.summary?'<p class="summary" id="summary-'+esc(p.id)+'" hidden>'+esc(p.summary)+'</p>':''
   return '<article class="entry" id="'+esc(p.id)+'" aria-labelledby="title-'+esc(p.id)+'">'+
-    '<div class="label">'+esc(labelFor(p))+'</div><div><h3 id="title-'+esc(p.id)+'">'+title+'</h3>'+
-    '<p class="by">'+esc(names(p.authors.split(', ')))+'</p>'+venue+
-    '<div class="actions">'+links.join('')+'</div>'+summary+'</div></article>'
+    '<div class="label">'+esc(label)+'</div><div><h3 id="title-'+esc(p.id)+'">'+title+'</h3>'+
+    '<p class="by">'+authorPrefix+esc(names(p.authors.split(', ')))+'</p>'+venue+context+
+    (links.length?'<div class="actions">'+links.join('')+'</div>':'')+summary+'</div></article>'
 }
 function switchSummary(button,open){
   button.setAttribute('aria-expanded', String(open))
@@ -119,7 +126,10 @@ function switchSummary(button,open){
 }
 if($('#entries')){
   const entries=$('#entries'), input=$('#query'), clear=$('#clear')
-  const types={articles:'journal articles',working:'working papers',other:'other publications'}
+  const types={
+    articles:'journal articles',working:'working papers',other:'other publications',
+    discussions:'conference discussions',erratum:'contributions to errata'
+  }
   let group='articles'
   $('.toolbar').hidden=false
   const groupOf=p=>p.type||'articles'
@@ -131,7 +141,10 @@ if($('#entries')){
   function display(){
     const query=input.value.trim()
     const data=sorted.filter(p=>query?
-      normal(query).split(' ').every(q=>normal([p.title,p.authors,p.year,p.status,p.summary,p.journal,p.doi,p.ssrn,types[groupOf(p)]].join(' ')).includes(q))
+      normal(query).split(' ').every(q=>normal([
+        p.title,p.authors,p.year,p.status,p.summary,p.journal,p.doi,p.ssrn,types[groupOf(p)],
+        p.month,p.conference,p.location,p.articleYear,p.context,p.type
+      ].join(' ')).includes(q))
       :groupOf(p)===group)
     for(const b of all('[data-type]')) b.setAttribute('aria-pressed',String(!query&&b.dataset.type===group))
     clear.hidden=!query
