@@ -65,9 +65,9 @@ nav a[aria-current]{color:var(--teal);font-weight:700}
 .profiles a:hover{color:var(--teal)}
 .profiles .icon{width:1.3rem;height:1.3rem;color:var(--teal)}
 .profiles .i-scholar{width:1.48rem;height:1.48rem}
-.portrait{position:relative;margin-right:12px;isolation:isolate}
-.portrait:after{content:"";position:absolute;border-radius:7px;inset:15px -15px -15px 15px;border:1px solid #779d9f;z-index:-1}
-.portrait img{width:100%;height:auto;aspect-ratio:1.1;object-fit:cover;object-position:19% center;border-radius:7px;box-shadow:0 8px 24px #102f4921}
+/* Match the reference shadow at 45 degrees, scaled to the portrait width. */
+.portrait{margin-right:12px;container-type:inline-size}
+.portrait img{width:100%;height:auto;aspect-ratio:1.1;object-fit:cover;object-position:19% center;box-shadow:6px 6px 18px rgba(51,51,51,.65);box-shadow:2.07cqw 2.07cqw 6.12cqw rgba(51,51,51,.65)}
 .selected{padding:3.5rem 0 4.7rem}
 .section-head{justify-content:space-between;gap:1rem;margin-bottom:1.9rem}
 .view,.text-link{width:fit-content}
@@ -75,10 +75,9 @@ nav a[aria-current]{color:var(--teal);font-weight:700}
 .feature{display:block;color:var(--copy);position:relative}
 .feature h3 a{color:inherit}
 .feature h3 a::after{content:"";position:absolute;inset:0}
-.art{display:block;position:relative;z-index:1;width:100%;aspect-ratio:4/3;background:#fff;border:1px solid var(--line);border-radius:5px;cursor:zoom-in;transition:border-color .2s}
+.art{display:block;position:relative;z-index:1;width:100%;aspect-ratio:4/3;cursor:zoom-in}
 .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:.7rem}
 .art svg{position:absolute;right:.38rem;bottom:.38rem;width:1.8rem;height:1.8rem;background:#fffffff5;color:var(--teal);padding:.25rem;border:1px solid var(--line);border-radius:50%}
-.art:is(:hover,:focus-visible){border-color:var(--teal)}
 .art:is(:hover,:focus-visible) svg{color:#fff;background:var(--teal)}
 .feature h3 a:hover,a:hover h3{color:var(--teal);text-decoration:underline;text-underline-offset:.18em}
 .feature .source{color:var(--teal);font-size:.9rem;font-weight:700;margin:1.1rem 0 .47rem;line-height:1.46}
@@ -218,7 +217,6 @@ dialog .actions{font-weight:700}
   .institution{order:3;margin-top:-1.36rem;font-size:1rem}
   .portrait{order:4;margin:0 8px 9px 0}
   .portrait img{aspect-ratio:1.54;object-position:25% 25%}
-  .portrait:after{inset:9px -9px -9px 9px}
   .intro{order:5;margin-top:.3rem;max-width:none;font-size:1.045rem}
   .profiles{order:6;margin:0;gap:.72rem 1.25rem;max-width:none}
   .profiles a{font-size:.92rem}
